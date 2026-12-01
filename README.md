@@ -55,7 +55,7 @@ The administrative interface provides tools to manage appointments, services, bu
 
 ### Screenshot 01
 
-![Alder & Blade screenshot 01](screenshots/01.png)
+![Alder & Blade screenshot 01](01.png)
 
 ### Screenshot 02
 
