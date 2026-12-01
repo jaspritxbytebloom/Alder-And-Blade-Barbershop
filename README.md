@@ -51,9 +51,67 @@ The administrative interface provides tools to manage appointments, services, bu
 - Booking configuration.
 - Admin account and security management.
 
-## Screenshots
+# Alder & Blade — GitHub Screenshot Gallery
 
-Screenshots of the application can be added to the `screenshots/` directory.
+### Screenshot 01
+
+![Alder & Blade screenshot 01](screenshots/01.png)
+
+### Screenshot 02
+
+![Alder & Blade screenshot 02](screenshots/02.png)
+
+### Screenshot 03
+
+![Alder & Blade screenshot 03](screenshots/03.png)
+
+### Screenshot 04
+
+![Alder & Blade screenshot 04](screenshots/04.png)
+
+### Screenshot 05
+
+![Alder & Blade screenshot 05](screenshots/05.png)
+
+### Screenshot 06
+
+![Alder & Blade screenshot 06](screenshots/06.png)
+
+### Screenshot 07
+
+![Alder & Blade screenshot 07](screenshots/07.png)
+
+### Screenshot 08
+
+![Alder & Blade screenshot 08](screenshots/08.png)
+
+### Screenshot 09
+
+![Alder & Blade screenshot 09](screenshots/09.png)
+
+### Screenshot 10
+
+![Alder & Blade screenshot 10](screenshots/10.png)
+
+### Screenshot 11
+
+![Alder & Blade screenshot 11](screenshots/11.png)
+
+### Screenshot 12
+
+![Alder & Blade screenshot 12](screenshots/12.png)
+
+### Screenshot 13
+
+![Alder & Blade screenshot 13](screenshots/13.png)
+
+### Screenshot 14
+
+![Alder & Blade screenshot 14](screenshots/14.png)
+
+## Email notification workflows
+
+![Email notification workflows](email-workflows.png)
 
 Suggested screenshots:
 
