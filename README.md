@@ -59,61 +59,38 @@ The administrative interface provides tools to manage appointments, services, bu
 
 ### Screenshot 02
 
-![Alder & Blade screenshot 02](screenshots/02.png)
+![Alder & Blade screenshot 02](02.png)
 
 ### Screenshot 03
 
-![Alder & Blade screenshot 03](screenshots/03.png)
+![Alder & Blade screenshot 03](03.png)
 
 ### Screenshot 04
 
-![Alder & Blade screenshot 04](screenshots/04.png)
+![Alder & Blade screenshot 04](04.png)
 
 ### Screenshot 05
 
-![Alder & Blade screenshot 05](screenshots/05.png)
+![Alder & Blade screenshot 05](05.png)
 
 ### Screenshot 06
 
-![Alder & Blade screenshot 06](screenshots/06.png)
+![Alder & Blade screenshot 06](06.png)
 
 ### Screenshot 07
 
-![Alder & Blade screenshot 07](screenshots/07.png)
+![Alder & Blade screenshot 07](07.png)
 
 ### Screenshot 08
 
-![Alder & Blade screenshot 08](screenshots/08.png)
-
-### Screenshot 09
-
-![Alder & Blade screenshot 09](screenshots/09.png)
-
-### Screenshot 10
-
-![Alder & Blade screenshot 10](screenshots/10.png)
-
-### Screenshot 11
-
-![Alder & Blade screenshot 11](screenshots/11.png)
+![Alder & Blade screenshot 08](08.png)
 
 ## Email Notification System
 
 Alder & Blade automatically sends email notifications to customers
 when their appointment status or schedule changes.
 
-![Alder & Blade Email Notifications](screenshots/alder_blade_email_notifications_collage.png)
-
-Suggested screenshots:
-
-- Homepage
-- Services catalogue
-- Craft section
-- Individual booking
-- Group booking
-- Booking confirmation
-- Admin dashboard
-- Appointment management
+![Alder & Blade Email Notifications](alder_blade_email_notifications_collage.png)
 
 ## Technology Stack
 
