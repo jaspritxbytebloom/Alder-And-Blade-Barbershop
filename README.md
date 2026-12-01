@@ -97,21 +97,12 @@ The administrative interface provides tools to manage appointments, services, bu
 
 ![Alder & Blade screenshot 11](screenshots/11.png)
 
-### Screenshot 12
+## Email Notification System
 
-![Alder & Blade screenshot 12](screenshots/12.png)
+Alder & Blade automatically sends email notifications to customers
+when their appointment status or schedule changes.
 
-### Screenshot 13
-
-![Alder & Blade screenshot 13](screenshots/13.png)
-
-### Screenshot 14
-
-![Alder & Blade screenshot 14](screenshots/14.png)
-
-## Email notification workflows
-
-![Email notification workflows](email-workflows.png)
+![Alder & Blade Email Notifications](screenshots/alder_blade_email_notifications_collage.png)
 
 Suggested screenshots:
 
