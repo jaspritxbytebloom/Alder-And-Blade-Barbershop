@@ -1,142 +1,171 @@
-# Alder-&-Blade Barber Shop
+# Alder & Blade — Barbershop & Salon Booking Platform
 
-**Traditional Craft. Modern Precision.**
+<p align="center">
+  <strong>Traditional Craft. Modern Precision.</strong><br>
+  A premium barbershop and salon booking experience with an appointment-management dashboard.
+</p>
 
-Alder & Blade is a premium salon and barbershop appointment booking and management web application designed to deliver an elegant booking experience for clients while providing administrators with an efficient appointment management system.
-
-## Overview
-
-Alder & Blade combines a premium, editorial-style frontend with a practical appointment management dashboard. Clients can explore salon services, select treatments, submit individual or group booking requests, and receive a booking reference.
-
-The administrative interface provides tools to manage appointments, services, business hours, blocked dates and booking-related settings.
-
-## Features
-
-### Public Website
-- Premium dark-themed design with warm gold accents.
-- Responsive navigation and layouts.
-- Salon services catalogue.
-- Service pricing and estimated durations.
-- Craft and brand presentation sections.
-- Appointment booking entry points.
-
-### Appointment Booking
-- Individual appointment booking.
-- Group booking requests for up to 8 people.
-- Multiple services per guest.
-- Customer contact information.
-- Dynamic booking summary.
-- Estimated total pricing.
-- Estimated appointment duration.
-- Booking reference generation.
-- Booking request confirmation.
-
-### Admin Dashboard
-- Appointment dashboard.
-- Active booking overview.
-- Pending and confirmed booking metrics.
-- Today's booking overview.
-- Upcoming appointments.
-- Appointment status management.
-- Appointment filtering.
-- Appointment detail viewing.
-- Rescheduling.
-- Cancellation.
-- Appointment completion.
-
-### Business Management
-- Service management.
-- Business hours management.
-- Blocked dates management.
-- Booking configuration.
-- Admin account and security management.
-
-# Alder & Blade — GitHub Screenshot Gallery
-
-### Screenshot 01
-
-![Alder & Blade screenshot 01](01.png)
-
-### Screenshot 02
-
-![Alder & Blade screenshot 02](02.png)
-
-### Screenshot 03
-
-![Alder & Blade screenshot 03](03.png)
-
-### Screenshot 04
-
-![Alder & Blade screenshot 04](04.png)
-
-### Screenshot 05
-
-![Alder & Blade screenshot 05](05.png)
-
-### Screenshot 06
-
-![Alder & Blade screenshot 06](06.png)
-
-### Screenshot 07
-
-![Alder & Blade screenshot 07](07.png)
-
-### Screenshot 08
-
-![Alder & Blade screenshot 08](08.png)
-
-## Email Notification System
-
-Alder & Blade automatically sends email notifications to customers
-when their appointment status or schedule changes.
-
-![Alder & Blade Email Notifications](alder_blade_email_notifications_collage.png)
-
-## Technology Stack
-
-- PHP
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- MySQLi
-
-## Project Status
-
-**Development Status:** Active Development
-
-Alder & Blade is being developed as a practical salon and barbershop booking and management solution.
-
-## Security
-
-The application should be deployed only after reviewing:
-
-- Server-side validation.
-- Database query security.
-- Authentication and session security.
-- CSRF protection.
-- Authorization controls.
-- Input sanitization and output escaping.
-- Database credentials and configuration.
-- Production error handling.
-
-## Installation
-
-1. Clone the repository.
-2. Place the project in your local PHP server directory.
-3. Create the required MySQL database.
-4. Import the project database SQL file.
-5. Configure the database connection.
-6. Start Apache and MySQL.
-7. Open the project in your browser.
-
-Installation instructions and database setup details will be updated as the project documentation is finalized.
-
-## License
-
-License information to be added.
+<p align="center">
+  <a href="https://github.com/jaspritxbytebloom/Alder-And-Blade-Barbershop"><img src="https://img.shields.io/badge/Project-GitHub-181717?logo=github" alt="GitHub"></a>
+  <img src="https://img.shields.io/badge/PHP-8.x-777BB4?logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Responsive-Design-success" alt="Responsive design">
+</p>
 
 ---
 
-**Alder & Blade**  
-*Craft. Detail. Ritual.*
+## Overview
+
+**Alder & Blade** is a barbershop and salon booking and management web application. It pairs a dark, editorial-style public website with a practical administrative interface for managing appointment requests and salon operations.
+
+Customers can explore services, request an individual appointment or coordinate a group booking. The admin area provides a central place to review and manage appointments and business settings.
+
+## Highlights
+
+### Public website
+- Premium dark visual theme with warm gold accents.
+- Responsive page layout and navigation.
+- Service catalogue with prices and estimated durations.
+- Brand and craft presentation.
+- Booking entry points from the website.
+
+### Appointment booking
+- Individual appointment requests.
+- Group booking requests for up to **8 people**.
+- Multiple services per guest.
+- Customer contact details.
+- Dynamic booking summary with estimated price and duration.
+- Booking reference generation.
+- Request acknowledgement.
+
+### Admin management
+- Dashboard overview of booking activity.
+- Pending, confirmed and other appointment status views.
+- Upcoming appointment list.
+- Appointment details and filtering.
+- Appointment confirmation and status management.
+- Appointment rescheduling, cancellation and completion.
+- Service catalogue management.
+- Business-hours management.
+- Blocked dates.
+- Booking and shop settings.
+- Account and security settings.
+
+### Email notifications
+Email notifications cover important appointment lifecycle events:
+
+- Appointment request received
+- Appointment confirmed
+- Appointment cancelled
+- Appointment rescheduled
+- Appointment completed
+
+See the email workflow gallery below.
+
+---
+
+## Screenshots
+
+### Public website
+
+| Homepage | Services |
+|---|---|
+| ![Homepage](01.png) | ![Services](02.png) |
+
+### Craft & booking experience
+
+| Craft section | Booking options |
+|---|---|
+| ![Craft](03.png) | ![Booking options](04.png) |
+
+### Booking flow
+
+| Booking form | Booking confirmation |
+|---|---|
+| ![Booking form](05.png) | ![Booking confirmation](06.png) |
+
+### Admin dashboard
+
+| Dashboard | Appointments |
+|---|---|
+| ![Admin dashboard](07.png) | ![Appointments](08.png) |
+
+### Email notification workflow
+
+![Alder & Blade email notifications](alder_blade_email_notifications_collage.png)
+
+---
+
+## Technology stack
+
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database interface:** MySQLi
+- **Frontend:** HTML5, CSS3, JavaScript
+- **UI:** Bootstrap (repository topic/implementation)
+- **Approach:** Server-rendered web application
+
+> This list reflects the project documentation and repository metadata. Please verify exact framework/library versions against the source before deploying.
+
+---
+
+## Installation
+
+> Installation details may vary depending on the database schema and configuration files included in the current repository.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/jaspritxbytebloom/Alder-And-Blade-Barbershop.git
+   ```
+
+2. Place the project in your local PHP web-server directory (for example, `htdocs` in XAMPP).
+
+3. Create the MySQL database required by the project.
+
+4. Import the project's database SQL file, if included.
+
+5. Update the database connection configuration with your local database credentials.
+
+6. Start Apache and MySQL from your local server environment.
+
+7. Open the project in your browser using your local server URL.
+
+**Before installation:** inspect the project files for the exact database name, SQL import file, configuration location, and entry point. These are not specified here to avoid inventing project-specific details.
+
+---
+
+## Security and deployment notes
+
+Before deploying publicly, review and test:
+
+- Prepared statements for database queries.
+- Server-side validation for all submitted data.
+- Output escaping to prevent XSS.
+- CSRF protection for state-changing actions.
+- Authentication, session handling and access control.
+- Secure handling of credentials and configuration.
+- Appointment data integrity and race conditions.
+- Email delivery configuration and error handling.
+- Production error logging and disabled debug output.
+- HTTPS and secure cookie settings.
+
+Do not use real customer data in screenshots, demos or public repositories. Review screenshots and repository files for sensitive information before publishing.
+
+---
+
+## Project status
+
+Alder & Blade is a portfolio and development project. Features, deployment instructions and security controls should be verified against the current code before production use.
+
+## License
+
+No license has been specified yet. Until a license is added, reuse, redistribution and modification permissions are not explicitly granted.
+
+---
+
+<p align="center">
+  <strong>Alder & Blade</strong><br>
+  Craft. Detail. Ritual.
+</p>
