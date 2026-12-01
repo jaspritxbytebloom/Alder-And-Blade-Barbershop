@@ -1,7 +1,5 @@
 # Alder-&-Blade Barber Shop
 
-# Alder & Blade
-
 **Traditional Craft. Modern Precision.**
 
 Alder & Blade is a premium salon and barbershop appointment booking and management web application designed to deliver an elegant booking experience for clients while providing administrators with an efficient appointment management system.
